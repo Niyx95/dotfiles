@@ -7,23 +7,23 @@
     "spacing": 0, // Gaps between modules (4px)
 
     "modules-left": [
-	"battery",
-	"power-profiles-daemon",
+      	"battery",
+      	"power-profiles-daemon",
         "sway/workspaces",
         "sway/mode",
         "sway/scratchpad"
     ],
 
     "modules-center": [
-	"sway/window"
+      	"sway/window"
     ],
 
     "modules-right": [
-
-        "network",
+        
         "pulseaudio",
+        "network",
         "memory",
-	"cpu",
+      	"cpu",
         "temperature",
         "backlight",
      // "sway/language",
