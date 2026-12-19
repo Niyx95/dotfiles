@@ -12,8 +12,5 @@
 ## foot
 - my own foot terminal emulator config
 
-## waybar
-- my own waybar config
-
 ## starship
 - my own starship config
