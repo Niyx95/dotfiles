@@ -49,7 +49,7 @@ alias ll='ls --color=auto -l'
 alias clr='clear'
 alias eza='eza -l --icons --git'
 alias emacs='emacs -nw'
-
+alias sleep='systemctl sleep'
 #Alias for Holberton(gcc)
 alias gcch='gcc -Wall -pedantic -Werror -Wextra -std=gnu89'
 
