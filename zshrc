@@ -4,8 +4,8 @@ export TERM=xterm-256color
 #Zoxide
 eval "$(zoxide init zsh)"
 #fzf
-source /usr/share/fzf/shell/key-bindings.zsh
-eval "$(fzf --zsh)"
+#source /usr/share/fzf/shell/key-bindings.zsh
+source <(fzf --zsh)
 #starship
 eval "$(starship init zsh)"
 
@@ -30,7 +30,7 @@ fpath+=${ZDOTDIR:-~}/.zsh_functions
 
 #History
 HISTFILE=~/.zsh_history
-HISTFILEZISE=1000
+HISTFILESIZE=1000
 HISTTIMEFORMAT="%a%d%b%c"
 setopt HIST_IGNORE_DUPS
 setopt HIST_IGNORE_SPACE
@@ -43,11 +43,12 @@ alias ga='git add'
 alias gs='git status'
 alias cmod='chmod'
 alias cown='chown'
-alias la='ls -la'
-alias ll='ls -l'
+alias ls='ls --color=auto'
+alias la='ls --color=auto -la'
+alias ll='ls --color=auto -l'
 alias clr='clear'
 alias eza='eza -l --icons --git'
-alias v='vim'
+alias emacs='emacs -nw'
 
 #Alias for Holberton(gcc)
 alias gcch='gcc -Wall -pedantic -Werror -Wextra -std=gnu89'
@@ -94,4 +95,4 @@ orange="\e[38;5;166m"
 #PS2="%F{red}%>%f"
 
 export LD_LIBRARY_PATH=/usr/local/lib
-export PATH=$HOME/.npm-gloabl/bin:$PATH
+export PATH=$HOME/.npm-global/bin:$PATH
